@@ -17,7 +17,7 @@ An AI-powered web app that summarizes PDF documents using Google Gemini AI.
 - Python
 - Streamlit
 - PyPDF2
-- Google Generative AI (Gemini)
+- Google Generative AI (Gemini).
 
 ---
 
